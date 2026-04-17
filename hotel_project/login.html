@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURUM — Login</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond&family=Jost&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --gold: #C9A84C;
+            --gold-light: #E8C97A;
+            --dark: #1A1410;
+        }
+
+        /* BACKGROUND */
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Jost', sans-serif;
+            background:
+                linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)),
+                url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1400&q=80') center/cover;
+        }
+
+        /* BOX */
+        .login-box {
+            width: 360px;
+            padding: 45px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(201, 168, 76, 0.2);
+            backdrop-filter: blur(30px);
+            text-align: center;
+            box-shadow: 0 25px 80px rgba(0, 0, 0, 0.7);
+            animation: fadeIn 0.8s ease;
+        }
+
+        /* TITLE */
+        .login-box h1 {
+            font-family: 'Cormorant Garamond';
+            font-size: 42px;
+            letter-spacing: 6px;
+            color: white;
+        }
+
+        .login-box span {
+            color: var(--gold);
+        }
+
+        /* SUBTITLE */
+        .subtitle {
+            font-size: 11px;
+            letter-spacing: 3px;
+            color: rgba(255, 255, 255, 0.5);
+            margin-bottom: 30px;
+        }
+
+        /* INPUT */
+        .login-box input {
+            width: 100%;
+            margin-bottom: 15px;
+            padding: 13px;
+            background: transparent;
+            border: 1px solid rgba(201, 168, 76, 0.2);
+            color: white;
+            outline: none;
+            transition: 0.3s;
+            border-radius: 10px;
+        }
+
+        .login-box input:focus {
+            border-color: var(--gold);
+            box-shadow: 0 0 12px rgba(201, 168, 76, 0.3);
+        }
+
+        /* BUTTON */
+        .login-box button {
+            width: 100%;
+            padding: 15px;
+            background: var(--gold);
+            border: none;
+            color: black;
+            font-size: 12px;
+            letter-spacing: 3px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .login-box button:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(201, 168, 76, 0.3);
+        }
+
+        /* SHOW PASSWORD */
+        .show-pass {
+            text-align: right;
+            font-size: 11px;
+            color: var(--gold);
+            cursor: pointer;
+            margin-bottom: 15px;
+        }
+
+        /* ANIMATION */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-box">
+        <h1>AUR<span>UM</span></h1>
+        <p class="subtitle">Luxury starts here</p>
+
+        <input type="email" id="email" placeholder="Email Address">
+
+        <input type="password" id="password" placeholder="Password">
+
+        <div class="show-pass" onclick="togglePass()">Show Password</div>
+
+        <button onclick="login()"><link rel="stylesheet" href="x.html">LOGIN →</button>
+
+    </div>
+
+    <script>
+
+        // SHOW / HIDE PASSWORD
+        function togglePass() {
+            const pass = document.getElementById("password");
+            pass.type = pass.type === "password" ? "text" : "password";
+        }
+
+        // LOGIN FUNCTION
+        function login() {
+            const email = document.getElementById("email").value;
+            const pass = document.getElementById("password").value;
+
+            if (!email || !pass) {
+                alert("Please fill all fields");
+                return;
+            }
+
+            // save user
+            localStorage.setItem("user", email);
+
+            // success animation
+            document.querySelector(".login-box").innerHTML = `
+    <h1 style="color:#C9A84C">WELCOME</h1>
+    <p style="color:white; letter-spacing:2px">Redirecting...</p>
+  `;
+
+            setTimeout(() => {
+                localStorage.setItem("user", email);
+                window.location.href = "index.html";
+            }, 1500);
+        }
+
+    </script>
+
+</body>
+
+</html>

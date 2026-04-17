@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AURUM — Luxury Hotel & Resort</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="x.css" />
+  </head>
+  <body>
+    <!-- ─── NAV ─── -->
+    <nav id="mainNav">
+      <a href="#" class="nav-logo">AUR<span>UM</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#rooms">Rooms</a></li>
+        <li><a href="#amenities">Amenities</a></li>
+        <li><a href="#restaurant">Dining</a></li>
+        <li><a href="#offers">Offers</a></li>
+        <li><a href="#location">Contact</a></li>
+  <!-- <a href="index.html" class="nav-logo">AUR<span>UM</span></a> -->
+
+         <li><a href="login.html" class="nav-cta">log in</a></li>
+      </ul>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+        <!-- <span></span><span></span><span></span> -->
+      </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <button class="mobile-close" id="mobileClose">✕</button>
+      <a href="#about" onclick="closeMobileMenu()">About</a>
+      <a href="#rooms" onclick="closeMobileMenu()">Rooms</a>
+      <a href="#amenities" onclick="closeMobileMenu()">Amenities</a>
+      <a href="#restaurant" onclick="closeMobileMenu()">Dining</a>
+      <a href="#offers" onclick="closeMobileMenu()">Offers</a>
+
+      <!-- <a href="#booking" onclick="closeMobileMenu()">Book Now</a> -->
+    </div>
+
+    <!-- ─── HERO ─── -->
+    <section id="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <div class="hero-badge">★ World's Finest Luxury Resort ★</div>
+        <h1 class="hero-title">
+          Experience<br /><em>Luxury</em> &<br />Comfort
+        </h1>
+        <p class="hero-subtitle">
+          Where Every Moment Becomes an Eternal Memory
+        </p>
+        <div class="booking-bar">
+          <div class="booking-field">
+            <label>Check In</label>
+            <input type="date" id="checkin" />
+          </div>
+          <div class="booking-field">
+            <label>Check Out</label>
+            <input type="date" id="checkout" />
+          </div>
+          <div class="booking-field">
+            <label>Guests</label>
+            <select>
+              <option>1 Guest</option>
+              <option>2 Guests</option>
+              <option>3 Guests</option>
+              <option>4 Guests</option>
+            </select>
+          </div>
+          <div class="booking-field">
+            <label>Room Type</label>
+            <select>
+              <option>Any Room</option>
+              <option>Deluxe Suite</option>
+              <option>Royal Suite</option>
+              <option>Presidential</option>
+            </select>
+          </div>
+          <button
+            class="booking-btn"
+            onclick="
+              document
+                .getElementById('booking')
+                .scrollIntoView({ behavior: 'smooth' })
+            "
+      
+             <li><a href="index.html" class="nav-cta">Book Now</a></li>
+          </button> 
+        </div>
+      </div>
+      <div class="hero-scroll">Scroll</div>
+    </section>
+
+    <!-- ─── ABOUT ─── -->
+    <section id="about">
+      <div class="about-grid">
+        <div class="about-text reveal-left">
+          <span class="section-label">Our Story</span>
+          <h2 class="section-title">
+            A Legacy of<br /><em>Timeless</em> Elegance
+          </h2>
+          <div class="divider"></div>
+          <p>
+            Nestled at the intersection of breathtaking natural beauty and
+            architectural magnificence, AURUM Hotel has redefined the art of
+            luxury hospitality since 1987. Each corner whispers stories of
+            refinement, every suite a sanctuary of comfort crafted for the
+            discerning traveler.
+          </p>
+          <p>
+            Our philosophy is simple: to anticipate every desire before it is
+            spoken. With a staff-to-guest ratio of 3:1, personalized service
+            isn't our promise — it is our culture, our identity, our obsession.
+          </p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <div class="stat-num">37</div>
+              <div class="stat-label">Years of Excellence</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">5★</div>
+              <div class="stat-label">Forbes Rating</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">240</div>
+              <div class="stat-label">Luxury Suites</div>
+            </div>
+          </div>
+        </div>
+        <div class="about-images reveal-right">
+          <img
+            class="about-img-main"
+            src="https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800&q=85"
+            alt="Luxury Hotel Interior"
+          />
+          <img
+            class="about-img-accent"
+            src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600&q=85"
+            alt="Hotel Room"
+          />
+          <div class="about-award">
+            <div class="aw-num">18</div>
+            <div class="aw-text">Global Awards</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── ROOMS ─── -->
+    <section id="rooms">
+      <div class="rooms-header reveal">
+        <span class="section-label">Accommodations</span>
+        <h2 class="section-title">Rooms &<br /><em>Suites</em></h2>
+        <div class="divider center"></div>
+        <p style="color: var(--warm-gray); line-height: 1.8; font-size: 15px">
+          Each room is a canvas of refined luxury, meticulously designed to
+          envelop you in unparalleled comfort.
+        </p>
+      </div>
+      <div class="rooms-filter reveal">
+        <button class="filter-btn active" onclick="filterRooms('all', this)">
+          All Rooms
+        </button>
+        <button class="filter-btn" onclick="filterRooms('suite', this)">
+          Suites
+        </button>
+        <button class="filter-btn" onclick="filterRooms('deluxe', this)">
+          Deluxe
+        </button>
+        <button class="filter-btn" onclick="filterRooms('villa', this)">
+          Villas
+        </button>
+      </div>
+      <div class="rooms-grid">
+        <div class="room-card reveal delay-1" data-type="deluxe">
+          <div class="room-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=700&q=85"
+              alt="Deluxe Room"
+            />
+            <span class="room-badge">Deluxe</span>
+          </div>
+          <div class="room-body">
+            <h3 class="room-title">Deluxe Garden View</h3>
+            <p class="room-price">From <strong>$320</strong> / night</p>
+            <div class="room-features">
+              <span class="room-feature">🛏 King Bed</span>
+              <span class="room-feature">📶 Free WiFi</span>
+              <span class="room-feature">🌿 Garden View</span>
+              <span class="room-feature">🛁 Soaking Tub</span>
+            </div>
+            <button
+              class="btn-outline"
+            onclick="goToBooking('Deluxe Garden View', 320)"
+            >
+             <link rel="stylesheet" href="index.html"> View Details 
+            </button>
+          </div>
+        </div>
+        <div class="room-card reveal delay-2" data-type="suite">
+          <div class="room-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=700&q=85"
+              alt="Junior Suite"
+            />
+            <span class="room-badge">Suite</span>
+          </div>
+          <div class="room-body">
+            <h3 class="room-title">Junior Ocean Suite</h3>
+            <p class="room-price">From <strong>$580</strong> / night</p>
+            <div class="room-features">
+              <span class="room-feature">🛏 King Bed</span>
+              <span class="room-feature">🌊 Ocean View</span>
+              <span class="room-feature">🍾 Butler</span>
+              <span class="room-feature">🏖 Balcony</span>
+            </div>
+            <button
+              class="btn-outline"
+              onclick="alert('Room details coming soon!')"
+            >
+              View Details
+            </button>
+          </div>
+        </div>
+        <div class="room-card reveal delay-3" data-type="suite">
+          <div class="room-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=700&q=85"
+              alt="Royal Suite"
+            />
+            <span class="room-badge">Royal</span>
+          </div>
+          <div class="room-body">
+            <h3 class="room-title">Royal Penthouse Suite</h3>
+            <p class="room-price">From <strong>$1,200</strong> / night</p>
+            <div class="room-features">
+              <span class="room-feature">🛏 2 King Beds</span>
+              <span class="room-feature">🌅 Panorama</span>
+              <span class="room-feature">🍾 24h Butler</span>
+              <span class="room-feature">🏊 Private Pool</span>
+            </div>
+            <button
+              class="btn-outline"
+              onclick="alert('Room details coming soon!')"
+            >
+              View Details
+            </button>
+          </div>
+        </div>
+        <div class="room-card reveal delay-2" data-type="villa">
+          <div class="room-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1540518614846-7eded433c457?w=700&q=85"
+              alt="Beach Villa"
+            />
+            <span class="room-badge">Villa</span>
+          </div>
+          <div class="room-body">
+            <h3 class="room-title">Beachfront Villa</h3>
+            <p class="room-price">From <strong>$2,400</strong> / night</p>
+            <div class="room-features">
+              <span class="room-feature">🛏 3 Bedrooms</span>
+              <span class="room-feature">🏊 Private Pool</span>
+              <span class="room-feature">🍳 Chef</span>
+              <span class="room-feature">🚗 Private Car</span>
+            </div>
+            <button
+              class="btn-outline"
+              onclick="alert('Room details coming soon!')"
+            >
+              View Details
+            </button>
+          </div>
+        </div>
+        <div class="room-card reveal delay-3" data-type="deluxe">
+          <div class="room-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=700&q=85"
+              alt="Executive Room"
+            />
+            <span class="room-badge">Executive</span>
+          </div>
+          <div class="room-body">
+            <h3 class="room-title">Executive Club Room</h3>
+            <p class="room-price">From <strong>$450</strong> / night</p>
+            <div class="room-features">
+              <span class="room-feature">🛏 King Bed</span>
+              <span class="room-feature">💼 Lounge Access</span>
+              <span class="room-feature">🍳 Breakfast</span>
+              <span class="room-feature">🌆 City View</span>
+            </div>
+            <button
+              class="btn-outline"
+              onclick="alert('Room details coming soon!')"
+            >
+              View Details
+            </button>
+          </div>
+        </div>
+        <div class="room-card reveal delay-4" data-type="suite">
+          <div class="room-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=700&q=85"
+              alt="Presidential Suite"
+            />
+            <span class="room-badge">Presidential</span>
+          </div>
+          <div class="room-body">
+            <h3 class="room-title">Presidential Suite</h3>
+            <p class="room-price">From <strong>$3,800</strong> / night</p>
+            <div class="room-features">
+              <span class="room-feature">🛏 Master Suite</span>
+              <span class="room-feature">🍽 Dining Room</span>
+              <span class="room-feature">🎭 Theater</span>
+              <span class="room-feature">🌐 Full Floor</span>
+            </div>
+            <button
+              class="btn-outline"
+              onclick="alert('Room details coming soon!')"
+            >
+              View Details
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── AMENITIES ─── -->
+    <section id="amenities">
+      <div class="amenities-header reveal">
+        <span class="section-label">Services</span>
+        <h2 class="section-title" style="color: var(--ivory)">
+          World-Class<br /><em>Amenities</em>
+        </h2>
+        <div class="divider center"></div>
+        <p class="section-desc">
+          Indulge in our curated selection of luxury services designed to
+          elevate every aspect of your stay.
+        </p>
+      </div>
+      <div class="amenities-grid">
+        <div class="amenity-card reveal delay-1">
+          <span class="amenity-icon">🧖</span>
+          <div class="amenity-name">Luxury Spa</div>
+          <div class="amenity-desc">Ancient rituals, modern science</div>
+        </div>
+        <div class="amenity-card reveal delay-2">
+          <span class="amenity-icon">🏊</span>
+          <div class="amenity-name">Infinity Pool</div>
+          <div class="amenity-desc">Merging sky and sea</div>
+        </div>
+        <div class="amenity-card reveal delay-3">
+          <span class="amenity-icon">🍽</span>
+          <div class="amenity-name">Fine Dining</div>
+          <div class="amenity-desc">Michelin-starred cuisine</div>
+        </div>
+        <div class="amenity-card reveal delay-4">
+          <span class="amenity-icon">💪</span>
+          <div class="amenity-name">Fitness Studio</div>
+          <div class="amenity-desc">State-of-the-art equipment</div>
+        </div>
+        <div class="amenity-card reveal delay-5">
+          <span class="amenity-icon">📶</span>
+          <div class="amenity-name">Free WiFi</div>
+          <div class="amenity-desc">High-speed throughout resort</div>
+        </div>
+        <div class="amenity-card reveal delay-1">
+          <span class="amenity-icon">✈️</span>
+          <div class="amenity-name">Airport Transfer</div>
+          <div class="amenity-desc">Private chauffeur service</div>
+        </div>
+        <div class="amenity-card reveal delay-2">
+          <span class="amenity-icon">🎾</span>
+          <div class="amenity-name">Tennis Courts</div>
+          <div class="amenity-desc">Pro coaching available</div>
+        </div>
+        <div class="amenity-card reveal delay-3">
+          <span class="amenity-icon">🍸</span>
+          <div class="amenity-name">Sky Lounge Bar</div>
+          <div class="amenity-desc">Panoramic sunset views</div>
+        </div>
+        <div class="amenity-card reveal delay-4">
+          <span class="amenity-icon">🚤</span>
+          <div class="amenity-name">Yacht Charter</div>
+          <div class="amenity-desc">Private sea excursions</div>
+        </div>
+        <div class="amenity-card reveal delay-5">
+          <span class="amenity-icon">👶</span>
+          <div class="amenity-name">Kids Club</div>
+          <div class="amenity-desc">Supervised enrichment</div>
+        </div>
+        <div class="amenity-card reveal delay-1">
+          <span class="amenity-icon">🎰</span>
+          <div class="amenity-name">Private Casino</div>
+          <div class="amenity-desc">VIP tables available</div>
+        </div>
+        <div class="amenity-card reveal delay-2">
+          <span class="amenity-icon">🛍</span>
+          <div class="amenity-name">Boutique Shops</div>
+          <div class="amenity-desc">Curated luxury brands</div>
+        </div>
+      </div>
+    </section>
+    <!-- ─── GALLERY ─── -->
+    <section id="gallery">
+      <div class="gallery-header reveal">
+        <span class="section-label">Visual Journey</span>
+        <h2 class="section-title">Our<br /><em>Gallery</em></h2>
+        <div class="divider center"></div>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item large reveal-left">
+          <img
+            src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=900&q=85"
+            alt="Hotel Lobby"
+          />
+          <div class="gallery-overlay"><span>Grand Lobby</span></div>
+        </div>
+        <div class="gallery-item reveal delay-1">
+          <img
+            src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=600&q=85"
+            alt="Spa"
+          />
+          <div class="gallery-overlay"><span>Spa & Wellness</span></div>
+        </div>
+        <div class="gallery-item reveal delay-2">
+          <img
+            src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=85"
+            alt="Restaurant"
+          />
+          <div class="gallery-overlay"><span>Fine Dining</span></div>
+        </div>
+        <div class="gallery-item reveal delay-3">
+          <img
+            src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=600&q=85"
+            alt="Pool"
+          />
+          <div class="gallery-overlay"><span>Infinity Pool</span></div>
+        </div>
+        <div class="gallery-item reveal delay-4">
+          <img
+            src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=600&q=85"
+            alt="Suite"
+          />
+          <div class="gallery-overlay"><span>Royal Suite</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── TESTIMONIALS ─── -->
+    <section id="testimonials">
+      <div class="testimonials-header reveal">
+        <span class="section-label">Guest Stories</span>
+        <h2 class="section-title">What Our<br /><em>Guests</em> Say</h2>
+        <div class="divider center"></div>
+      </div>
+      <div class="testimonials-track">
+        <div class="testimonial-card reveal delay-1">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">
+            "AURUM didn't just meet our expectations — it transcended them
+            entirely. The butler service was extraordinary, the food sublime,
+            and the ocean suite left us breathless."
+          </p>
+          <div class="testimonial-author">
+            <img
+              class="author-avatar"
+              src="https://i.pravatar.cc/100?img=47"
+              alt="Guest"
+            />
+            <div>
+              <div class="author-name">Catherine Beaumont</div>
+              <div class="author-country">Paris, France</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal delay-2">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">
+            "We celebrated our 25th anniversary here and every single detail was
+            perfect. The staff remembered our names, our preferences — this is
+            what true luxury means."
+          </p>
+          <div class="testimonial-author">
+            <img
+              class="author-avatar"
+              src="https://i.pravatar.cc/100?img=33"
+              alt="Guest"
+            />
+            <div>
+              <div class="author-name">James & Sophia Reid</div>
+              <div class="author-country">London, UK</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal delay-3">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">
+            "The spa is a complete universe unto itself. Four hours felt like
+            four minutes. The Presidential Suite offers a level of privacy and
+            grandeur I've never experienced before."
+          </p>
+          <div class="testimonial-author">
+            <img
+              class="author-avatar"
+              src="https://i.pravatar.cc/100?img=60"
+              alt="Guest"
+            />
+            <div>
+              <div class="author-name">Ahmad Al-Rashid</div>
+              <div class="author-country">Dubai, UAE</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── RESTAURANT ─── -->
+    <section id="restaurant">
+      <div class="restaurant-grid">
+        <img
+          src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700&q=85"
+          alt="Restaurant"
+        />
+        <img
+          src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=700&q=85"
+          alt="Food"
+        />
+        <img
+          src="https://images.unsplash.com/photo-1515669097368-22e68427d265?w=700&q=85"
+          alt="Cuisine"
+        />
+        <img
+          src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=700&q=85"
+          alt="Dessert"
+        />
+      </div>
+      <div class="restaurant-content reveal-right">
+        <span class="section-label">Culinary Arts</span>
+        <h2 class="section-title">AURELIA<br /><em>Restaurant</em></h2>
+        <div class="divider"></div>
+        <p>
+          Guided by three Michelin-starred Chef Antonio Marrone, AURELIA offers
+          an extraordinary culinary journey that celebrates seasonal ingredients
+          sourced from our private gardens and the finest global purveyors. Each
+          plate is a masterpiece, each meal a memory.
+        </p>
+        <div class="cuisine-tags">
+          <span class="cuisine-tag">French</span>
+          <span class="cuisine-tag">Mediterranean</span>
+          <span class="cuisine-tag">Japanese</span>
+          <span class="cuisine-tag">Tasting Menus</span>
+        </div>
+        <button class="btn-solid">Reserve a Table</button>
+      </div>
+    </section>
+
+    <!-- ─── OFFERS ─── -->
+    <section id="offers">
+      <div class="offers-header reveal">
+        <span class="section-label">Exclusive Deals</span>
+        <h2 class="section-title">Special<br /><em>Offers</em></h2>
+        <div class="divider center"></div>
+      </div>
+      <div class="offers-grid">
+        <div class="offer-card reveal delay-1">
+          <img
+            src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=700&q=85"
+            alt="Honeymoon Package"
+          />
+          <div class="offer-overlay">
+            <span class="offer-discount">Save 30%</span>
+            <h3 class="offer-title">Honeymoon Escape</h3>
+            <p class="offer-desc">
+              7 nights in an Ocean Suite with private dinners & spa credits
+            </p>
+            <div class="offer-price">From $3,290 total</div>
+          </div>
+        </div>
+        <div class="offer-card reveal delay-2">
+          <img
+            src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=700&q=85"
+            alt="Summer Package"
+          />
+          <div class="offer-overlay">
+            <span class="offer-discount">Early Bird</span>
+            <h3 class="offer-title">Summer Solstice</h3>
+            <p class="offer-desc">
+              Book 60 days ahead and receive complimentary breakfast & transfers
+            </p>
+            <div class="offer-price">From $520 / night</div>
+          </div>
+        </div>
+        <div class="offer-card reveal delay-3">
+          <img
+            src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=700&q=85"
+            alt="Wellness Package"
+          />
+           <div class="offer-overlay">
+            <span class="offer-discount">Exclusive</span>
+            <h3 class="offer-title">Wellness Retreat</h3>
+            <p class="offer-desc">
+              5-night package with daily spa treatments & nutrition program
+            </p>
+            <div class="offer-price">From $2,100 total</div>
+          </div>
+        </div>
+      </div>
+    </section> 
+
+    <!-- ─── BOOKING ───
+    <section id="booking">
+      <div class="booking-content">
+        <div class="reveal">
+          <span class="section-label">Reservations</span>
+          <h2 class="section-title" style="color: var(--ivory)">
+            Reserve Your<br /><em>Stay</em>
+          </h2>
+          <div class="divider center"></div>
+          <p>
+            Begin your journey to unparalleled luxury. Our reservations team is
+            available 24 hours a day, 7 days a week.
+          </p>
+        </div>
+        <div class="booking-form reveal delay-2">
+          <div class="form-row">
+            <div class="form-group">
+              <label>First Name</label>
+              <input type="text" placeholder="Your First Name" />
+            </div>
+            <div class="form-group">
+              <label>Last Name</label>
+              <input type="text" placeholder="Your Last Name" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" placeholder="email@example.com" />
+            </div>
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" placeholder="+1 (000) 000-0000" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Check-In Date</label>
+              <input type="date" />
+            </div>
+            <div class="form-group">
+              <label>Check-Out Date</label>
+              <input type="date" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Room Type</label>
+              <select>
+                <option>Select Room Type</option>
+                <option>Deluxe Garden View</option>
+                <option>Junior Ocean Suite</option>
+                <option>Royal Penthouse Suite</option>
+                <option>Beachfront Villa</option>
+                <option>Presidential Suite</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Guests</label>
+              <select>
+                <option>1 Guest</option>
+                <option>2 Guests</option>
+                <option>3 Guests</option>
+                <option>4+ Guests</option>
+              </select>
+            </div>
+          </div>
+          <div style="margin-top: 8px; text-align: center">
+            <button
+              class="btn-solid"
+              style="padding: 18px 60px; font-size: 12px"
+              onclick="
+                alert('Thank you! Our team will contact you within 24 hours.')
+              "
+            >
+              Confirm Reservation →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section> -->
+
+    <!-- ─── LOCATION ─── -->
+    <section id="location" style="padding: 0">
+      <div class="location-grid">
+        <div class="location-map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3608.5!2d55.274!3d25.197!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDExJzQ5LjIiTiA1NcKwMTYnMjYuNCJF!5e0!3m2!1sen!2s!4v1234567890"
+            allowfullscreen=""
+            loading="lazy"
+          ></iframe>
+        </div>
+        <div class="location-info reveal-right">
+          <span class="section-label">Find Us</span>
+          <h2 class="section-title">Our<br /><em>Location</em></h2>
+          <div class="divider"></div>
+          <ul class="contact-list">
+            <li>
+              <span class="contact-icon">📍</span>
+              <span
+                >1 Aurum Boulevard, Palm Jumeirah,<br />Dubai, UAE 00000</span
+              >
+            </li>
+            <li>
+              <span class="contact-icon">📞</span>
+              <span>+971 (4) 800 AURUM<br />24/7 Concierge Service</span>
+            </li>
+            <li>
+              <span class="contact-icon">✉️</span>
+              <span
+                >reservations@aurumhotel.com<br />concierge@aurumhotel.com</span
+              >
+            </li>
+            <li>
+              <span class="contact-icon">✈️</span>
+              <span
+                >35 minutes from Dubai International Airport<br />Private
+                helicopter landing available</span
+              >
+            </li>
+            <li>
+              <span class="contact-icon">🕐</span>
+              <span
+                >Check-in: 3:00 PM — Check-out: 12:00 PM<br />Early/late check
+                available upon request</span
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── FOOTER ─── -->
+    <footer>
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">AURUM</div>
+          <p>
+            Where every sunrise brings a new story and every sunset a cherished
+            memory. AURUM — the gold standard in luxury hospitality.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-link">f</a>
+            <a href="#" class="social-link">in</a>
+            <a href="#" class="social-link">ig</a>
+            <a href="#" class="social-link">tw</a>
+            <a href="#" class="social-link">yt</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About AURUM</a></li>
+            <li><a href="#rooms">Rooms & Suites</a></li>
+            <li><a href="#amenities">Amenities</a></li>
+            <li><a href="#restaurant">Dining</a></li>
+            <li><a href="#offers">Special Offers</a></li>
+            <li><a href="#booking">Book Now</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Hotel Services</h4>
+          <ul>
+            <li><a href="#">Spa & Wellness</a></li>
+            <li><a href="#">Weddings & Events</a></li>
+            <li><a href="#">Business Centre</a></li>
+            <li><a href="#">Concierge</a></li>
+            <li><a href="#">Airport Transfer</a></li>
+            <li><a href="#">Loyalty Program</a></li>
+          </ul>
+        </div>
+        <div class="footer-col newsletter">
+          <h4>Newsletter</h4>
+          <p>
+            Subscribe to receive exclusive offers, seasonal packages, and
+            curated travel inspiration from AURUM.
+          </p>
+          <div class="newsletter-form">
+            <input
+              class="newsletter-input"
+              type="email"
+              placeholder="Your email address"
+            />
+            <button class="newsletter-btn">→</button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 AURUM Hotel & Resort. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="x.js">
+      function goToBooking(roomName, price) {
+    // حفظ بيانات الغرفة في localStorage عشان نستخدمها في صفحة الدفع
+    localStorage.setItem('selected_room', roomName);
+    localStorage.setItem('selected_price', price);
+    
+    // التوجيه إلى صفحة الدفع
+    window.location.href = 'index.html';
+}
+    </script>
+    
+  </body>
+</html>
